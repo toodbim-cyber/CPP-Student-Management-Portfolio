@@ -61,3 +61,6 @@ The program stores book information in a file named `library.txt`.
 ## Author
 
 C++ Programming Portfolio
+## Screenshot
+
+![Library Management System](library-screenshot.png)
