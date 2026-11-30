@@ -2,9 +2,11 @@
 
 Welcome to my programming portfolio.
 
-## About Me
-I am a C++ programmer interested in
-Object-Oriented Programming and software development.
+I am a C++ programmer focused on building practical
+software applications using Object-Oriented Programming (OOP).
+
+I enjoy solving programming problems, debugging existing code,
+modifying applications, and developing small software projects.
 
 ### 1. Library Management System (C++)
 
